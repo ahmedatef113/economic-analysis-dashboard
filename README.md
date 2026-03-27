@@ -13,20 +13,6 @@ This project analyzes global economic indicators using Python and Power BI.
 - Python (Pandas, Data Cleaning)
 - Power BI (Dashboard & Data Visualization)
 
-## 📈 Dashboard Preview
-
-### Overview
-![Overview](images/overview.png)
-
-### Growth Analysis
-![Growth](images/growth.png)
-
-### Inflation Analysis
-![Inflation](images/inflation.png)
-
-### Employment & Debt
-![Employment](images/employment.png)
-
 ## 📂 Files
 - `notebooks/analysis.ipynb` → Data cleaning and analysis  
 - `powerbi/dashboard.pbix` → Power BI dashboard  
